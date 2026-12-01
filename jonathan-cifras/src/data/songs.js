@@ -945,4 +945,94 @@ Senhor dos Senhores
 
 `,
   },
+  {
+    id: "playlist-casamento",
+    title: "Playlist Casamento",
+    tone: "C",
+    category: "casamento",
+    chords: `
+
+========================================
+1. SANTO ESPÍRITO (Jesus + Bíblia + Pastores)
+   Apenas refrão — Tom: ?
+========================================
+
+(cifra do refrão aqui)
+
+
+----------------------------------------
+2. VELHA INFÂNCIA (Noivo)
+   Apenas refrão 1 — Tom: ?
+----------------------------------------
+
+(cifra do refrão 1 aqui)
+
+
+----------------------------------------
+3. SINÔNIMOS (Padrinhos)
+   Completa — Tom: ?
+----------------------------------------
+
+(cifra completa aqui)
+
+
+----------------------------------------
+4. A BÊNÇÃO (Daminhas)
+   Apenas segunda parte — Tom: ?
+----------------------------------------
+
+(cifra da segunda parte aqui)
+
+
+----------------------------------------
+5. MARCHA NUPCIAL + PARA TI EU VOU (Noiva)
+   Marcha (Wagner) — Tom: C
+----------------------------------------
+
+(Melodia - notas)
+G  C  C  C   |   G  D  B  C
+G  C  F  F   E  D  C  B  C  D
+
+(Acompanhamento)
+[C]    [G]    [C]
+[C]    [F]    [C]    [G]    [C]
+
+-- Para Ti Eu Vou: apenas a ponte — Tom: ? --
+
+(cifra da ponte aqui)
+
+
+----------------------------------------
+6. BAD BOY (Segurança)
+   Apenas chorus — Tom: ?
+----------------------------------------
+
+(cifra do chorus aqui)
+
+
+----------------------------------------
+7. SONHO (Aliança)
+   Apenas refrão — Tom: ?
+----------------------------------------
+
+(cifra do refrão aqui)
+
+
+----------------------------------------
+8. ALIANÇA (Beijo)
+   Apenas refrão — Tom: ?
+----------------------------------------
+
+(cifra do refrão aqui)
+
+
+----------------------------------------
+9. MARRY YOU (Saída)
+   Completa — Tom: ?
+----------------------------------------
+
+(cifra completa aqui)
+
+`,
+  },
 ];

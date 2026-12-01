@@ -61,6 +61,8 @@ export default function Home() {
 
   const espirituais = filtered.filter((s) => s.category === "espiritual");
 
+  const casamento = filtered.filter((s) => s.category === "casamento");
+
   const filterActive = category !== "all" || tone !== "all" || sort !== "az";
 
   function Card(song, index) {
@@ -137,6 +139,13 @@ export default function Home() {
                   onClick={() => setCategory("espiritual")}
                 >
                   Espirituais
+                </button>
+
+                <button
+                  className={category === "casamento" ? "active" : ""}
+                  onClick={() => setCategory("casamento")}
+                >
+                  Casamento
                 </button>
               </div>
 
@@ -217,7 +226,23 @@ export default function Home() {
         </section>
       )}
 
-      {agitadas.length === 0 && espirituais.length === 0 && (
+      {/* CASAMENTO */}
+
+      {casamento.length > 0 && (
+        <section className="section">
+          <h2 className="section-title">
+            <i className="bi bi-heart-fill"></i> Casamento
+            <span className="count">{casamento.length}</span>
+          </h2>
+          <hr />
+
+          {casamento.map(Card)}
+        </section>
+      )}
+
+      {agitadas.length === 0 &&
+        espirituais.length === 0 &&
+        casamento.length === 0 && (
         <div className="section empty">Nenhuma música encontrada.</div>
       )}
     </div>
