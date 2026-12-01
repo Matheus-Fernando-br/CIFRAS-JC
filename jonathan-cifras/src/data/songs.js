@@ -954,9 +954,10 @@ Senhor dos Senhores
     chords: `
 ============================================
 1. SANTO ESPÍRITO - Laura Souguellis
-   (Jesus + Bíblia + Pastores) · Refrão · Tom: E
+   (Jesus + Bíblia + Pastores) · Refrão + Segunda parte · Tom: E
 ============================================
 
+(Refrão)
 [E9]
 Santo Espírito, és bem-vindo aqui
    [A5(7M)]           [F#m7]
@@ -975,12 +976,54 @@ Vem inundar, encher esse lugar
       [A5(7M)]            [F#m7]
 Sermos inundados por Tua glória, Senhor
 
+(Instrumental 2x)
+
+(Segunda Parte)
+[A5(7M)]        [E/G#]
+       Vamos provar
+      [F#m7]        [E/G#]
+Quão real é Tua presença
+[A5(7M)]        [E/G#]
+       Vamos provar
+       [F#m7]      [E/G#]
+A Tua glória e bondade
+
+[A5(7M)]        [E/G#]
+       Vamos provar
+      [F#m7]        [E/G#]
+Quão real é Tua presença
+[A5(7M)]        [E/G#]
+       Vamos provar
+       [F#m7]      [E/G#]
+A Tua glória e bondade
+
+[A5(7M)]        [E/G#]
+       Vamos provar
+      [F#m7]        [E/G#]
+Quão real é Tua presença
+[A5(7M)]        [E/G#]
+       Vamos provar
+       [F#m7]      [E/G#]
+A Tua glória e bondade
+
+[A5(7M)]        [E/G#]
+       Vamos provar
+      [F#m7]        [E/G#]
+Quão real é Tua presença
+[A5(7M)]        [E/G#]
+       Vamos provar
+       [F#m7]      [E/G#]   [A5(7M)]
+A Tua glória e bondade, Senhor
+
 
 --------------------------------------------
 2. VELHA INFÂNCIA - Tribalistas
-   (Noivo) · Refrão 1 · Tom: F#m
+   (Noivo) · Intro + Refrões · Tom: F#m
 --------------------------------------------
 
+(Intro) [F#m]  [Bm]  [E]  [F#m]
+
+(Refrão)
          [Bm]
 Eu gosto de você
 [E]       [F#m]
@@ -1002,6 +1045,16 @@ De ser criança
 [E]                [F#m]
   Da nossa velha infância
 
+(Refrão 2)
+[Bm]
+Seus olhos meu clarão
+[E]           [F#m]
+  Me guiam dentro da escuridão
+            [Bm]
+Seus pés me abrem o caminho
+[E]            [F#m]
+  Eu sigo e nunca me sinto só
+
 
 --------------------------------------------
 3. SINÔNIMO - Zé Ramalho
@@ -1009,39 +1062,8 @@ De ser criança
 --------------------------------------------
 
 (Intro) [D] [A/C#] [Em] [G] [A7]
-       [D] [A/C#] [Em] [G] [A7]
-       [D] [A/C#] [Em] [G] [A7]
-       [D] [A/C#] [Em] [G] [A7]
-
-(Tab - Riff 1)
-
-E|-10-9-7-9-7----7-------------------10----------------|
-B|------------10---10-----8-10-8-7-8-------------------|
-G|-----------------------------------------------------|
-D|-----------------------------------------------------|
-A|-----------------------------------------------------|
-E|-----------------------------------------------------|
-
-(Tab - Riff 2)
-
-E|--------------------------------7--------------------|
-B|-7-7-7-7-7---5---------5-----------------------------|
-G|-----------7---7-6---7---7-6-7-----------------------|
-D|-----------------------------------------------------|
-A|-----------------------------------------------------|
-E|-----------------------------------------------------|
-
-(Tab - Riff 3)
-
-E|-----------------------------------------------------|
-B|-7h8-7-----------------------------------------------|
-G|-------9-7-------------------------------------------|
-D|-----------7---4h5-4---------------------------------|
-A|-----------------------------------------------------|
-E|-----------------------------------------------------|
 
 (Primeira Parte)
-
 [D]                    [A/C#]
   Quanto o tempo o coração
       [Em]    [D/F#] [G] [A7]
@@ -1050,6 +1072,7 @@ Leva pra saber
   Que o sinônimo de amar
      [Em] [D/F#] [G] [A7]
 É sofrer
+
 [D]            [A/C#]
   No aroma de amores
              [Em]  [D/F#] [G] [A7]
@@ -1059,21 +1082,12 @@ Pode haver espinhos
         [Em] [D/F#] [G]
 E ser sozinho
 
-(Tab - Riff 4)
-
-E|-----------------------------------------------------|
-B|---7-7h8----10-8-7-----------------------------------|
-G|-9-----------------9-7-6-----------------------------|
-D|-------------------------9-7-9--7----------7---------|
-A|----------------------------------10-9-7-------------|
-E|-----------------------------------------------------|
-
 (Pré-Refrão)
-
 [A]             [G]
   Na solidão de casa
-      [A] [G] (Riff 5)
+      [A] [G]
 Descansar
+
 [A]            [Em]        [D]
   O sentido da vida, encontrar
 [A/C#]
@@ -1081,17 +1095,7 @@ Ninguém pode dizer onde
         [Em]     [D/F#] [G] [A7]
 A felicidade está
 
-(Tab - Riff 5)
-
-E|-10-9-7-9-7----7-------------------------------------|
-B|------------10---10-8-10-8-7--8h10-8-7---------------|
-G|---------------------------------------9-------------|
-D|-----------------------------------------------------|
-A|-----------------------------------------------------|
-E|-----------------------------------------------------|
-
 (Refrão)
-
 [D]                    [A/C#]
   O amor é feito de paixões
                    [Em]
@@ -1105,63 +1109,42 @@ De contar os seus segredos
 [D/F#] [G]        [A7]   [D]
      Sinônimo de amor é amar
 
-( Riff 1 )
-( Riff 3 )
-( [A/C#] [Em] [D/F#] [G] [A7] )
-
 (Segunda Parte)
-
-(Tab - Riff 6)
-
-E|-----------------------------------------------------|
-B|---7-7h8-7-------------------------------------------|
-G|-9---------9------7h9-7------------------------------|
-D|--------------7h9------------------------------------|
-A|-----------------------------------------------------|
-E|-----------------------------------------------------|
-
 [D]                  [A/C#]
   Quem revelará o mistério
-    [Em]     ( Riff 6 ) [D/F#] [G] [A7]
+    [Em] [D/F#] [G] [A7]
 Que tenha fé
 [D]                   [A/C#]
   E quantos segredos traz
                     [Em]
 O coração de uma mulher
 
-( Riff 6 ) [D/F#] [G] [A7]
-
 [D]                   [A/C#]
   Como é triste a tristeza
                  [Em]
 Mendigando um sorriso
-
-( Riff 6 ) [D/F#] [G] [A7]
 
 [D]                    [A/C#]
   Um cego procurando a luz
                    [Em] [D/F#] [G]
 Na imensidão do paraíso
 
-(Riff 4)
-
 (Pré-Refrão)
-
 [A]                [G]
   Quem tem amor na vida
-    [A]   (Riff 5) [G]
+    [A] [G]
 Tem sorte
 [A]                [Em]
   Quem na fraqueza sabe
              [D]
 Ser bem mais forte
+
 [A/C#]
 Ninguém pode dizer onde
         [Em]     [D/F#] [G] [A7]
 A felicidade está
 
 (Refrão)
-
 [D]                    [A/C#]
   O amor é feito de paixões
                    [Em]
@@ -1188,14 +1171,7 @@ De contar os seus segredos
 [D/F#] [G]        [A7]   [D]
      Sinônimo de amor é amar
 
-( Riff 1 )
-( Riff 2 )
-( Riff 3 )
-( [A/C#] [Em] [G] [A7] )
-( [D] [A/C#] [Em] [G] [A7] )
-
 (Segunda Parte)
-
 [D]                  [A/C#]
   Quem revelará o mistério
     [Em]    [D/F#] [G] [A7]
@@ -1204,6 +1180,7 @@ Que tenha fé
   E quantos segredos traz
                     [Em] [D/F#] [G] [A7]
 O coração de uma mulher
+
 [D]                   [A/C#]
   Como é triste a tristeza
                  [Em] [D/F#] [G] [A7]
@@ -1214,7 +1191,6 @@ Mendigando um sorriso
 Na imensidão do paraíso
 
 (Refrão Final)
-
 [D]                    [A/C#]
   O amor é feito de paixões
                    [Em]
@@ -1248,8 +1224,10 @@ De contar os seus segredos
 
 --------------------------------------------
 4. A BÊNÇÃO - Gabriel Guedes
-   (Daminhas) · Segunda parte · Tom: Bb
+   (Daminhas) · Intro + Segunda parte · Tom: Bb
 --------------------------------------------
+
+(Intro) [Gm7]  [Eb7M]  [Bb]  [F4]  [F]
 
       [Gm]
 Que a bênção se derrame
@@ -1551,7 +1529,7 @@ PARA TI EU VOU - Central 3 · Ponte · Tom: C
 - - - - - - - - - - - - - - - - - - - - - -
 
 [F]         [G]
-Me lembraste   de Tuas promessas
+Me lembraste de Tuas promessas
 [Am]
 Me moldaste, até meu ser desfeito ser
 
@@ -1559,13 +1537,12 @@ Me moldaste, até meu ser desfeito ser
   Teu amor me envolve
                     [Am]
 Não há medo em Teu amor
-
 Capturou-me
 
 [F]         [G]
-Me lembraste   de Tuas promessas
-[Am]        [Em]                     [F]
-Me moldaste,    até meu ser desfeito ser
+Me lembraste de Tuas promessas
+[Am]        [Em]                  [F]
+Me moldaste, até meu ser desfeito ser
 
                    [G]
 Teu amor me envolve
@@ -1575,15 +1552,14 @@ Não há medo em Teu amor
 Capturou-me
 
 [F]         [G]
-Me lembraste   de Tuas promessas
-[Am]        [Em]                     [F]
-Me moldaste,    até meu ser desfeito ser
+Me lembraste de Tuas promessas
+[Am]        [Em]                  [F]
+Me moldaste, até meu ser desfeito ser
 
                    [G]
 Teu amor me envolve
                     [Am]
 Não há medo em Teu amor
-
 Capturou-me
 
 
