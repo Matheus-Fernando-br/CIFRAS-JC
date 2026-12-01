@@ -948,37 +948,37 @@ Senhor dos Senhores
   {
     id: "playlist-casamento",
     title: "Playlist Casamento",
-    tone: "C",
+    tone: "E",
     category: "casamento",
     chords: `
 
 ========================================
-1. SANTO ESPÍRITO (Jesus + Bíblia + Pastores)
-   Apenas refrão — Tom: ?
+1. SANTO ESPÍRITO - Laura Souguellis (Jesus + Bíblia + Pastores)
+   Apenas refrão — Tom: E
 ========================================
 
 (cifra do refrão aqui)
 
 
 ----------------------------------------
-2. VELHA INFÂNCIA (Noivo)
-   Apenas refrão 1 — Tom: ?
+2. VELHA INFÂNCIA - Tribalistas (Noivo)
+   Apenas refrão 1 — Tom: F#m
 ----------------------------------------
 
 (cifra do refrão 1 aqui)
 
 
 ----------------------------------------
-3. SINÔNIMOS (Padrinhos)
-   Completa — Tom: ?
+3. SINÔNIMO - Zé Ramalho (Padrinhos)
+   Completa — Tom: D
 ----------------------------------------
 
 (cifra completa aqui)
 
 
 ----------------------------------------
-4. A BÊNÇÃO (Daminhas)
-   Apenas segunda parte — Tom: ?
+4. A BÊNÇÃO - Gabriel Guedes (Daminhas)
+   Apenas segunda parte — Tom: Bb
 ----------------------------------------
 
 (cifra da segunda parte aqui)
@@ -986,49 +986,43 @@ Senhor dos Senhores
 
 ----------------------------------------
 5. MARCHA NUPCIAL + PARA TI EU VOU (Noiva)
-   Marcha (Wagner) — Tom: C
+   Marcha Nupcial - Felix Mendelssohn — Tom: C
 ----------------------------------------
 
-(Melodia - notas)
-G  C  C  C   |   G  D  B  C
-G  C  F  F   E  D  C  B  C  D
+(notas da marcha aqui)
 
-(Acompanhamento)
-[C]    [G]    [C]
-[C]    [F]    [C]    [G]    [C]
-
--- Para Ti Eu Vou: apenas a ponte — Tom: ? --
+-- Para Ti Eu Vou - Central 3: apenas a ponte — Tom: C --
 
 (cifra da ponte aqui)
 
 
 ----------------------------------------
-6. BAD BOY (Segurança)
-   Apenas chorus — Tom: ?
+6. BAD BOYS - Inner Circle (Segurança)
+   Apenas chorus — Tom: Am
 ----------------------------------------
 
 (cifra do chorus aqui)
 
 
 ----------------------------------------
-7. SONHO (Aliança)
-   Apenas refrão — Tom: ?
+7. SONHO - Khorus (Aliança)
+   Apenas refrão — Tom: E
 ----------------------------------------
 
 (cifra do refrão aqui)
 
 
 ----------------------------------------
-8. ALIANÇA (Beijo)
-   Apenas refrão — Tom: ?
+8. ALIANÇA - Tribalistas (Beijo)
+   Apenas refrão — Tom: Bbm
 ----------------------------------------
 
 (cifra do refrão aqui)
 
 
 ----------------------------------------
-9. MARRY YOU (Saída)
-   Completa — Tom: ?
+9. MARRY YOU - Bruno Mars (Saída)
+   Completa — Tom: Bb
 ----------------------------------------
 
 (cifra completa aqui)
