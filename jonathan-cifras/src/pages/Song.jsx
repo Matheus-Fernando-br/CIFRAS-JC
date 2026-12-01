@@ -7,18 +7,23 @@ import ScrollControl from "../components/ScrollControl";
 
 const notes = ["C", "C#", "D", "D#", "E", "F", "F#", "G", "G#", "A", "A#", "B"];
 
+const flats = ["C", "Db", "D", "Eb", "E", "F", "Gb", "G", "Ab", "A", "Bb", "B"];
+
 function transposeChord(chord, step) {
-  let match = chord.match(/[A-G]#?/);
+  if (step === 0) return chord;
 
-  if (!match) return chord;
+  // transpõe a tônica e o baixo (ex: A/C#), aceitando sustenidos e bemóis
+  return chord.replace(/(^|\/)([A-G])([#b]?)/g, (match, prefix, note, accidental) => {
+    const root = note + accidental;
 
-  let root = match[0];
+    const scale = accidental === "b" ? flats : notes;
 
-  let index = notes.indexOf(root);
+    const index = scale.indexOf(root);
 
-  let newIndex = (index + step + 12) % 12;
+    if (index === -1) return match;
 
-  return chord.replace(root, notes[newIndex]);
+    return prefix + scale[(index + step + 120) % 12];
+  });
 }
 
 function transposeLyrics(text, step) {
@@ -52,7 +57,7 @@ export default function Song() {
       <div className="song-card">
         <div className="song-header">
           <h2>{song.title}</h2>
-          <span className="song-artist">Jonathan César</span>
+          <span className="song-artist">{song.artist || "Jonathan César"}</span>
         </div>
 
         <Player src={song.audio} />
